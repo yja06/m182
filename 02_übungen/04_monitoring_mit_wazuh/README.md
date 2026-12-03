@@ -13,9 +13,7 @@
 
 ---
 
-## 1. Ausgangslage
-
-Wazuh ist eine kostenlose, quelloffene SIEM- und XDR-Plattform. Sie sammelt Logs und Sicherheitsereignisse von sogenannten Endpunkten (Server, PCs, Container) und wertet sie zentral aus. Dafür läuft auf dem Endpunkt ein kleiner Agent, der seine Daten an einen zentralen Manager schickt. Im Dashboard sieht man dann an einem Ort, was auf allen überwachten Systemen passiert.
+## 1. Ziel
 
 Ziel in diesem Auftrag: Wazuh installieren, den Container `hardeninglab` als Endpunkt überwachen, ihn härten und zeigen, wie Wazuh die Härtung sichtbar macht.
 
