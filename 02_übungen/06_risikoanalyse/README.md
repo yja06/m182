@@ -14,6 +14,8 @@ Ich bin IT-Sicherheitsbeauftragter in einer Firma mit etwa 50 Leuten. Ich schaue
 ---
 
 ## Aufgabe 1: Risikoanalyse für drei Systeme
+<img width="846" height="693" alt="image" src="https://github.com/user-attachments/assets/7dd98550-fe0b-417f-92fa-a7e692e7eb1b" />
+
 
 | System | Bedrohung | Schwachstelle | Wahrscheinlichkeit | Schweregrad | Schutzziele | Bewertung |
 |--------|-----------|---------------|--------------------|-------------|-------------|-----------|
