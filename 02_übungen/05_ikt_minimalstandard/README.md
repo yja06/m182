@@ -83,6 +83,3 @@ Organisationen ein Werkzeug geben, mit dem sie selbst ihre Resilienz gegen IKT-R
 - IKT-Minimalstandard (NCSC / BWL), Ausgabe 2023: https://ncsc.admin.ch/dam/ncsc/de/dokumente/infos-unternehmen/ikt-minimalstandards/IKT-Minimalstandard-2023-DE.pdf.download.pdf/IKT-Minimalstandard-2023-DE.pdf
 - NIST Cybersecurity Framework: https://www.nist.gov/cyberframework
 
----
-
-_Fusszeile: [Dein Name] · 03.12.2026 · IKT-Resilienz (ikt_minimalstandard)_

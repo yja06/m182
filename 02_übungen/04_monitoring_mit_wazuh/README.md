@@ -11,7 +11,7 @@
 7. [Quellen](#7-quellen)
 
 ---
-
+*
 ## 1. Worum geht es
 
 Wazuh ist ein gratis SIEM. Auf dem System, das man überwachen will, läuft ein kleiner Agent, der seine Daten an einen zentralen Manager schickt. Im Dashboard sieht man dann an einem Ort, was auf dem System los ist.
