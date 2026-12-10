@@ -50,5 +50,3 @@ Die Bedrohung ist noch da, aber ohne Schwachstelle kann sie kaum etwas anrichten
 Weil viele Angriffe auf die Menschen zielen, zum Beispiel Phishing oder schwache Passwörter. Da nützt die beste Technik wenig, wenn die Leute nicht geschult sind oder klare Abläufe fehlen, etwa für Updates oder Backups. Technik und Organisation gehören zusammen, erst beide zusammen geben einen guten Schutz.
 
 ---
-
-_Fusszeile: [Dein Name] · 10.12.2026 · Risikoanalyse (auftrag_risikoanalyse)_
